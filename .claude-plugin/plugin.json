@@ -1,0 +1,26 @@
+{
+  "name": "domainomatics",
+  "displayName": "Domainomatics",
+  "version": "0.2.0",
+  "description": ".com domain intelligence for Claude: upcoming drops, domain histories, name scores and daily zone trends.",
+  "license": "MIT",
+  "author": {
+    "name": "Domainomatics",
+    "email": "support@domainomatics.com",
+    "url": "https://www.domainomatics.com"
+  },
+  "homepage": "https://www.domainomatics.com",
+  "documentationUrl": "https://github.com/digdan/domainomatics-claude-plugin#readme",
+  "privacyPolicyUrl": "https://www.domainomatics.com/privacy",
+  "supportUrl": "mailto:support@domainomatics.com",
+  "keywords": [
+    "domains",
+    "domain names",
+    "domainer",
+    "expiring domains",
+    "dropped domains",
+    "zone file",
+    "rdap",
+    "naming"
+  ]
+}

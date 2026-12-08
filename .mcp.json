@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "domainomatics": {
+      "type": "http",
+      "url": "https://www.domainomatics.com/mcp"
+    }
+  }
+}
